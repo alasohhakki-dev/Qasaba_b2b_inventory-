@@ -1,0 +1,13 @@
+{
+  "appId": "com.qasaba.app",
+  "appName": "قَصَبة",
+  "webDir": "mobile-shell",
+  "backgroundColor": "#0a0f13",
+  "server": {
+    "url": "https://YOUR-DOMAIN.example",
+    "cleartext": false
+  },
+  "ios": {
+    "contentInset": "never"
+  }
+}
